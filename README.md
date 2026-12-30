@@ -47,4 +47,7 @@ npm run build    # Type-check and build production bundle
 
 ## Deployment (GitHub Pages)
 
+- **Repository**: https://github.com/parthivbathula/project-web-bp
+- **Live Site**: https://parthivbathula.github.io/project-web-bp/
+
 Pushing to `main` triggers `.github/workflows/deploy.yml` to build and deploy the `dist/` bundle automatically to GitHub Pages.
