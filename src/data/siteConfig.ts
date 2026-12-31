@@ -79,18 +79,18 @@ export interface SiteConfig {
 const social = {
   email: 'hello@example.com',
   instagramUrl: 'https://instagram.com/yourhandle',
-  linkedinUrl: 'https://linkedin.com/in/yourhandle',
-  githubUrl: 'https://github.com/yourhandle',
+  linkedinUrl: 'https://www.linkedin.com/in/parthiv-bathula-883256393',
+  githubUrl: 'https://github.com/parthivbathula',
   youtubeUrl: 'https://youtube.com/@yourhandle',
 };
 
 export const siteConfig: SiteConfig = {
   profile: {
-    name: 'Your Name',
+    name: 'Parthiv Bathula',
     description: 'AI, Technology, Career & Learning Resources.',
     image: './avatar.jpg',
-    imageAlt: 'Minimalist monogram avatar for Your Name',
-    initials: 'YN',
+    imageAlt: 'Minimalist monogram avatar for Parthiv Bathula',
+    initials: 'PB',
   },
 
   social,
@@ -218,7 +218,7 @@ export const siteConfig: SiteConfig = {
 
   footer: {
     tagline: 'Curated resources for curious minds and builders.',
-    copyrightName: 'Your Name',
+    copyrightName: 'Parthiv Bathula',
     brandLabel: 'Personal Resource Hub',
   },
 };
